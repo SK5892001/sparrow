@@ -1,0 +1,101 @@
+.head{
+    border: 1px solid yellowgreen;
+    height: 100px;
+    width: 100%;
+    background-image: url(https://images.pexels.com/photos/1133957/pexels-photo-1133957.jpeg);
+    background-repeat: no-repeat;
+    background-size: 10px 40px 30px 40px;
+
+}
+.Headh1{
+    text-align: center;
+    text-transform: capitalize;
+    
+    
+    
+}
+    .Head-sub{
+        border: none;
+        height: 50px;
+        width: 100px;
+        margin-top: -60px;
+        margin-left: 250px;
+        background-image: url(https://th.bing.com/th/id/OIP.DaTmSN2kzsXuyavwYQEpkgHaE6?w=147&h=108&c=7&qlt=90&bgcl=fc7c29&r=0&o=6&pid=13.1);
+        background-repeat: no-repeat;
+        background-size: contain;
+    }   .Head-sub1{
+        border: none;
+        height: 50px;
+        width: 100px;
+        margin-top: -50px;
+        margin-left: 950px;
+        
+        background-image: url(https://th.bing.com/th/id/OIP.DaTmSN2kzsXuyavwYQEpkgHaE6?w=147&h=108&c=7&qlt=90&bgcl=fc7c29&r=0&o=6&pid=13.1);
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    /* head is finish */
+
+    /* A div is start */
+    .A{
+        border: none;
+        height: 500px;
+        width: 100%;
+        /* background-image:url(./assets/anime-style-couple-characters-with-fire.jpg); */
+        /* background-repeat: no-repeat; */
+        /* background-size: 1303px 500px; */
+        background-color: bisque;
+        z-index: -1;
+    }.a{
+        border: none;
+        height: 204px;
+        width: 291px;
+        margin-top: 50px;
+        margin-left: 20px;
+    }.a1{
+        border:none;
+        height: 100px;
+        width: 497px;
+        margin-top: -139px;
+        margin-left: 474px;
+        text-decoration: wavy;
+        text-transform: capitalize;text-align: center;
+        
+        transition:width 2s;
+    }.a1:hover{
+        width: 100px;
+        height: 200px;
+        background-color: blueviolet;
+        cursor: pointer;
+    }
+    .aa{
+        border: none;
+        height: 150px;
+        width: 250px;
+        margin-top: -140px;
+        margin-left: 1050px;
+    }.aaimg{
+        width: 250px;
+        height: 149px;
+        opacity: 1px;
+    }
+    .a11{
+        border: none;
+        height: 100px;
+        width: 375px;
+        margin-left: -980px;
+        margin-top: 50px;
+        position: fixed;
+        text-align: center;
+        color: rgb(10, 10, 10);
+        text-transform: capitalize;
+         transition: width 2s;
+    }
+    .a11:hover{
+        background-color: slategrey;
+        height: 100px;
+        width: 300px;
+       
+    
+    }
